@@ -1,0 +1,11 @@
+node_modules/
+dist/
+99_Archive*/
+_archive*/
+*.zip
+*.part_*
+*.pdf
+*.psd
+*.log
+.DS_Store
+Thumbs.db
